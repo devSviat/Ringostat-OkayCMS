@@ -35,6 +35,7 @@
 - PHP 8.5+
 - OkayCMS 4.5.3 (чиста або [форк](https://github.com/devSviat/OkayCMS-Fork))
 - Перевірено на PHP 8.5 — на чистій OkayCMS 4.5.3 і на форку
+- На PHP 8.6 CI перевіряє синтаксис і проганяє тести модуля на форку.
 - Акаунт Ringostat
 - **Auth-key** та **Project id** з кабінету Ringostat
 - Щоб дзвінки підтягувались автоматично — має працювати планувальник задач OkayCMS (scheduler/cron)
